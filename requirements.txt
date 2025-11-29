@@ -1,0 +1,43 @@
+# Core Data Libraries
+pandas==2.2.2
+numpy==1.26.4
+python-dateutil==2.8.2
+
+# YAML Config
+PyYAML==6.0.1
+
+# Statistical Analysis / Math
+scipy==1.11.4
+statsmodels==0.14.1
+
+# Visualizations (Optional but useful for reports)
+matplotlib==3.8.2
+seaborn==0.13.2
+
+# Machine Learning (optional future usage)
+scikit-learn==1.4.0
+
+# Agentic / Orchestration Utilities
+langchain==0.1.0           # Optional if you extend agents
+langchain-community==0.0.20
+tenacity==8.2.3            # Retry logic for agents
+
+# LLM Integration (optional but recommended)
+openai==1.6.1              # If creative generation uses LLM
+tiktoken==0.5.2
+
+# Logging / Monitoring
+loguru==0.7.2
+
+# File ops and utils
+pyarrow==14.0.1            # For fast CSV/Parquet handling
+psutil==5.9.6              # For performance diagnostics
+
+# Testing
+pytest==7.4.3
+
+# Type checking (optional)
+mypy==1.7.1
+
+# Formatting (optional but recommended)
+black==23.11.0

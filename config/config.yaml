@@ -1,0 +1,7 @@
+seed: 42
+data_path: data/synthetic_fb_ads_sample.csv
+low_ctr_threshold: 0.02
+min_spend_for_analysis: 50
+report_output: reports/report.md
+insights_output: reports/insights.json
+creatives_output: reports/creatives.json

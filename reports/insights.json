@@ -1,0 +1,100 @@
+[
+  {
+    "campaign": "MEN COMFORTMAX LAUNCH",
+    "hypothesis": "High ROAS variability (small sample or budget shifts)",
+    "rationale": "ROAS std=3.91",
+    "suggested_metrics": [
+      "roas",
+      "spend"
+    ],
+    "evidence": {
+      "avg_ctr": 0.016231578947368423,
+      "total_spend": 10414.48
+    },
+    "confidence": 0.99
+  },
+  {
+    "campaign": "Men  ComfortMax  Launch",
+    "hypothesis": "High ROAS variability (small sample or budget shifts)",
+    "rationale": "ROAS std=30.76",
+    "suggested_metrics": [
+      "roas",
+      "spend"
+    ],
+    "evidence": {
+      "avg_ctr": 0.015152631578947367,
+      "total_spend": 8447.470000000001
+    },
+    "confidence": 0.99
+  },
+  {
+    "campaign": "Men Comf-rtMax Launch",
+    "hypothesis": "High ROAS variability (small sample or budget shifts)",
+    "rationale": "ROAS std=10.71",
+    "suggested_metrics": [
+      "roas",
+      "spend"
+    ],
+    "evidence": {
+      "avg_ctr": 0.0165,
+      "total_spend": 1373.01
+    },
+    "confidence": 0.99
+  },
+  {
+    "campaign": "Men ComfortMax Launch",
+    "hypothesis": "High ROAS variability (small sample or budget shifts)",
+    "rationale": "ROAS std=18.30",
+    "suggested_metrics": [
+      "roas",
+      "spend"
+    ],
+    "evidence": {
+      "avg_ctr": 0.015107936507936511,
+      "total_spend": 29391.74
+    },
+    "confidence": 0.99
+  },
+  {
+    "campaign": "Men Comfortmax Launch",
+    "hypothesis": "High ROAS variability (small sample or budget shifts)",
+    "rationale": "ROAS std=16.15",
+    "suggested_metrics": [
+      "roas",
+      "spend"
+    ],
+    "evidence": {
+      "avg_ctr": 0.01700625,
+      "total_spend": 16211.75
+    },
+    "confidence": 0.99
+  },
+  {
+    "campaign": "Men_ComfortMax_Launch",
+    "hypothesis": "High ROAS variability (small sample or budget shifts)",
+    "rationale": "ROAS std=11.73",
+    "suggested_metrics": [
+      "roas",
+      "spend"
+    ],
+    "evidence": {
+      "avg_ctr": 0.016148387096774196,
+      "total_spend": 14918.710000000001
+    },
+    "confidence": 0.99
+  },
+  {
+    "campaign": "men comfortmax launch",
+    "hypothesis": "High ROAS variability (small sample or budget shifts)",
+    "rationale": "ROAS std=63.30",
+    "suggested_metrics": [
+      "roas",
+      "spend"
+    ],
+    "evidence": {
+      "avg_ctr": 0.016724999999999997,
+      "total_spend": 9985.699999999997
+    },
+    "confidence": 0.99
+  }
+]

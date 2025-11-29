@@ -1,0 +1,590 @@
+{
+  "insights": [
+    {
+      "campaign": "MEN COMFORTMAX LAUNCH",
+      "hypothesis": "High ROAS variability (small sample or budget shifts)",
+      "rationale": "ROAS std=3.91",
+      "suggested_metrics": [
+        "roas",
+        "spend"
+      ],
+      "evidence": {
+        "avg_ctr": 0.016231578947368423,
+        "total_spend": 10414.48
+      },
+      "confidence": 0.99
+    },
+    {
+      "campaign": "Men  ComfortMax  Launch",
+      "hypothesis": "High ROAS variability (small sample or budget shifts)",
+      "rationale": "ROAS std=30.76",
+      "suggested_metrics": [
+        "roas",
+        "spend"
+      ],
+      "evidence": {
+        "avg_ctr": 0.015152631578947367,
+        "total_spend": 8447.470000000001
+      },
+      "confidence": 0.99
+    },
+    {
+      "campaign": "Men Comf-rtMax Launch",
+      "hypothesis": "High ROAS variability (small sample or budget shifts)",
+      "rationale": "ROAS std=10.71",
+      "suggested_metrics": [
+        "roas",
+        "spend"
+      ],
+      "evidence": {
+        "avg_ctr": 0.0165,
+        "total_spend": 1373.01
+      },
+      "confidence": 0.99
+    },
+    {
+      "campaign": "Men ComfortMax Launch",
+      "hypothesis": "High ROAS variability (small sample or budget shifts)",
+      "rationale": "ROAS std=18.30",
+      "suggested_metrics": [
+        "roas",
+        "spend"
+      ],
+      "evidence": {
+        "avg_ctr": 0.015107936507936511,
+        "total_spend": 29391.74
+      },
+      "confidence": 0.99
+    },
+    {
+      "campaign": "Men Comfortmax Launch",
+      "hypothesis": "High ROAS variability (small sample or budget shifts)",
+      "rationale": "ROAS std=16.15",
+      "suggested_metrics": [
+        "roas",
+        "spend"
+      ],
+      "evidence": {
+        "avg_ctr": 0.01700625,
+        "total_spend": 16211.75
+      },
+      "confidence": 0.99
+    },
+    {
+      "campaign": "Men_ComfortMax_Launch",
+      "hypothesis": "High ROAS variability (small sample or budget shifts)",
+      "rationale": "ROAS std=11.73",
+      "suggested_metrics": [
+        "roas",
+        "spend"
+      ],
+      "evidence": {
+        "avg_ctr": 0.016148387096774196,
+        "total_spend": 14918.710000000001
+      },
+      "confidence": 0.99
+    },
+    {
+      "campaign": "men comfortmax launch",
+      "hypothesis": "High ROAS variability (small sample or budget shifts)",
+      "rationale": "ROAS std=63.30",
+      "suggested_metrics": [
+        "roas",
+        "spend"
+      ],
+      "evidence": {
+        "avg_ctr": 0.016724999999999997,
+        "total_spend": 9985.699999999997
+      },
+      "confidence": 0.99
+    }
+  ],
+  "creatives": [
+    {
+      "campaign": "MEN COMF RTMAX LAUNCH",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Breathable microfiber that moves with you \u2014 limited offer on men trunks.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "MEN COMF RTMAX LAUNCH",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Breathable microfiber that moves with you \u2014 limited offer on men trunks.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "MEN COMF RTMAX LAUNCH",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Breathable microfiber that moves with you \u2014 limited offer on men trunks.']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "MEN COMFORTMAX LAUNCH",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Seamless confidence for every day \u2014 new men athletic briefs.', 'Hot & comfy: men briefs now 20% off \u2014 feel the difference.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "MEN COMFORTMAX LAUNCH",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Seamless confidence for every day \u2014 new men athletic briefs.', 'Hot & comfy: men briefs now 20% off \u2014 feel the difference.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "MEN COMFORTMAX LAUNCH",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Seamless confidence for every day \u2014 new men athletic briefs.', 'Hot & comfy: men briefs now 20% off \u2014 feel the difference.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men  Co fortMax  Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Summer\u2011ready essentials \u2014 sweat\u2011wicking men inner vests.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men  Co fortMax  Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Summer\u2011ready essentials \u2014 sweat\u2011wicking men inner vests.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men  Co fortMax  Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Summer\u2011ready essentials \u2014 sweat\u2011wicking men inner vests.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men  Comf rtMax  Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Doctors recommend breathable bamboo \u2014 meet our men athletic briefs.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men  Comf rtMax  Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Doctors recommend breathable bamboo \u2014 meet our men athletic briefs.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men  Comf rtMax  Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Doctors recommend breathable bamboo \u2014 meet our men athletic briefs.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men  ComfortMax  Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Cooling mesh panels for workouts \u2014 men boxers you\u2019ll actually love.', 'Summer\u2011ready essentials \u2014 sweat\u2011wicking men athletic briefs.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men  ComfortMax  Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Cooling mesh panels for workouts \u2014 men boxers you\u2019ll actually love.', 'Summer\u2011ready essentials \u2014 sweat\u2011wicking men athletic briefs.']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men  ComfortMax  Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Cooling mesh panels for workouts \u2014 men boxers you\u2019ll actually love.', 'Summer\u2011ready essentials \u2014 sweat\u2011wicking men athletic briefs.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men Comf-rtMax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Stretch that snaps back \u2014 durable men trunks.', 'Stretch that snaps back \u2014 durable men briefs.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men Comf-rtMax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Stretch that snaps back \u2014 durable men trunks.', 'Stretch that snaps back \u2014 durable men briefs.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men Comf-rtMax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Stretch that snaps back \u2014 durable men trunks.', 'Stretch that snaps back \u2014 durable men briefs.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men Comfort-ax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Stretch that snaps back \u2014 durable men trunks.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men Comfort-ax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Stretch that snaps back \u2014 durable men trunks.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men Comfort-ax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Stretch that snaps back \u2014 durable men trunks.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men ComfortMax L unch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Stretch that snaps back \u2014 durable men briefs.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men ComfortMax L unch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Stretch that snaps back \u2014 durable men briefs.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men ComfortMax L unch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Stretch that snaps back \u2014 durable men briefs.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men ComfortMax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Breathable organic cotton that moves with you \u2014 limited offer on men briefs.', 'No ride\u2011up guarantee \u2014 best\u2011selling men briefs back in stock.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men ComfortMax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Breathable organic cotton that moves with you \u2014 limited offer on men briefs.', 'No ride\u2011up guarantee \u2014 best\u2011selling men briefs back in stock.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men ComfortMax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Breathable organic cotton that moves with you \u2014 limited offer on men briefs.', 'No ride\u2011up guarantee \u2014 best\u2011selling men briefs back in stock.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men ComfortMax Lunch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['No ride\u2011up guarantee \u2014 best\u2011selling men athletic briefs back in stock.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men ComfortMax Lunch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['No ride\u2011up guarantee \u2014 best\u2011selling men athletic briefs back in stock.']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men ComfortMax Lunch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['No ride\u2011up guarantee \u2014 best\u2011selling men athletic briefs back in stock.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men ComfortMax_Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Summer\u2011ready essentials \u2014 sweat\u2011wicking men briefs.']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men ComfortMax_Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Summer\u2011ready essentials \u2014 sweat\u2011wicking men briefs.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men ComfortMax_Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Summer\u2011ready essentials \u2014 sweat\u2011wicking men briefs.']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men Comfortmax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Breathable bamboo that moves with you \u2014 limited offer on men boxers.', 'Cooling mesh panels for workouts \u2014 men boxers you\u2019ll actually love.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men Comfortmax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Breathable bamboo that moves with you \u2014 limited offer on men boxers.', 'Cooling mesh panels for workouts \u2014 men boxers you\u2019ll actually love.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men Comfortmax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Breathable bamboo that moves with you \u2014 limited offer on men boxers.', 'Cooling mesh panels for workouts \u2014 men boxers you\u2019ll actually love.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men Comfortmax Lunch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Push comfort, not wires \u2014 everyday men boxers.']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men Comfortmax Lunch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Push comfort, not wires \u2014 everyday men boxers.']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men Comfortmax Lunch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Push comfort, not wires \u2014 everyday men boxers.']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men_Com-ortMax_Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Doctors recommend breathable bamboo \u2014 meet our men boxers.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men_Com-ortMax_Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Doctors recommend breathable bamboo \u2014 meet our men boxers.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men_Com-ortMax_Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Doctors recommend breathable bamboo \u2014 meet our men boxers.']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men_ComfortMax_Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Cooling mesh panels for workouts \u2014 men athletic briefs you\u2019ll actually love.', 'Wire\u2011free ease, cloud\u2011soft cups \u2014 men inner vests that fits right.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men_ComfortMax_Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Cooling mesh panels for workouts \u2014 men athletic briefs you\u2019ll actually love.', 'Wire\u2011free ease, cloud\u2011soft cups \u2014 men inner vests that fits right.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Men_ComfortMax_Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Cooling mesh panels for workouts \u2014 men athletic briefs you\u2019ll actually love.', 'Wire\u2011free ease, cloud\u2011soft cups \u2014 men inner vests that fits right.']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Mn ComfortMax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['Push comfort, not wires \u2014 everyday men athletic briefs.']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Mn ComfortMax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['Push comfort, not wires \u2014 everyday men athletic briefs.']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "Mn ComfortMax Launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['Push comfort, not wires \u2014 everyday men athletic briefs.']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "men co fortmax launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['All\u2011day comfort, zero pinch \u2014 try our men inner vests!']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "men co fortmax launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['All\u2011day comfort, zero pinch \u2014 try our men inner vests!']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "men co fortmax launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['All\u2011day comfort, zero pinch \u2014 try our men inner vests!']",
+        "cta": "Shop Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "men comfortmax launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 1 inspired by: ['All\u2011day comfort, zero pinch \u2014 try our men inner vests!', 'Breathable cotton that moves with you \u2014 limited offer on men inner vests.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "men comfortmax launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 2 inspired by: ['All\u2011day comfort, zero pinch \u2014 try our men inner vests!', 'Breathable cotton that moves with you \u2014 limited offer on men inner vests.']",
+        "cta": "Learn More"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    },
+    {
+      "campaign": "men comfortmax launch",
+      "suggested_creative": {
+        "headline": "Limited Offer: Try our product now",
+        "body": "Variant 3 inspired by: ['All\u2011day comfort, zero pinch \u2014 try our men inner vests!', 'Breathable cotton that moves with you \u2014 limited offer on men inner vests.']",
+        "cta": "Buy Now"
+      },
+      "reason": "Short, urgency-driven headline + clearer CTA."
+    }
+  ]
+}
